@@ -13,11 +13,13 @@ const corsOptions = {
     origin: [
         'http://localhost:5173', 
         'http://localhost:5174',
+        'https://juktir-janala-ser.vercel.app/',
+       'https://exquisite-stardust-158eed.netlify.app/'
         // পরবর্তীতে এখানে netlify এর লাইভ লিঙ্ক এড করতে হবে
     ],
     credentials: true,
     optionSuccessStatus: 200,
-};
+}; 
 
 app.use(cors(corsOptions));
 app.use(express.json());
